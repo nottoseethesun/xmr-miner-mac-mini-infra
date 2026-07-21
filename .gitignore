@@ -1,0 +1,11 @@
+# Local Claude Code settings — machine-specific, not for publication.
+.claude/
+
+# Built artifacts / cruft (should never be here anyway)
+*.a
+*.nohttp.bak
+xmr-stak-rx
+build/
+CMakeCache.txt
+CMakeFiles/
+.DS_Store

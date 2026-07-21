@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>Label</key>             <string>net.nottotouchthesun.xmrstak</string>
+  <key>UserName</key>          <string>USERNAME</string>
+  <key>WorkingDirectory</key>  <string>/Users/USERNAME/code/xmr-stak/github-repo/xmr-stak/bin</string>
+  <key>ProgramArguments</key>  <array>
+    <string>/Users/USERNAME/code/xmr-stak/github-repo/xmr-stak/bin/xmr-stak-rx</string>
+  </array>
+  <key>RunAtLoad</key>         <true/>
+  <key>KeepAlive</key>
+  <dict>
+    <key>PathState</key>
+    <dict>
+      <key>/Users/USERNAME/.xmrstak_enabled</key>
+      <true/>
+    </dict>
+  </dict>
+  <key>StandardOutPath</key>   <string>/usr/local/var/log/xmrstak.log</string>
+  <key>StandardErrorPath</key> <string>/usr/local/var/log/xmrstak.err</string>
+</dict></plist>
