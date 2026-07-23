@@ -32,3 +32,13 @@ Anything sensitive in the archived copies is a **placeholder** — the Cronitor 
 `USERNAME` for the account name. Fill in the real values before deploying; the real Cronitor
 credential lives only on the box, so **this repo is safe to publish**. (Local `.claude/` settings
 are gitignored.)
+
+## License
+
+Licensed under the Apache License, Version 2.0 — see [`LICENSE`](LICENSE) for the full text, or
+<http://www.apache.org/licenses/LICENSE-2.0>.
+
+Unless required by applicable law or agreed to in writing, software distributed under the License
+is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express
+or implied. See the License for the specific language governing permissions and limitations under
+the License.
